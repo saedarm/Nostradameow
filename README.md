@@ -6,9 +6,11 @@ You play Rosie, an orange tabby with a Hairball Semiconductor HB-9 chip in her c
 
 It's a 3D puzzle platformer that runs in a browser, on a computer or a phone. There are two chapters, a boss fight with a food machine, and an endless house of random rooms.
 
-[Watch the trailer](trailer.mp4) (1:13, no big spoilers)
+**[Play it in your browser](https://saedarm.github.io/Nostradameow/)**
 
-## Run it
+[Watch the trailer](https://saedarm.github.io/Nostradameow/trailer.mp4) (1:13, no big spoilers)
+
+## Run it yourself
 
 The game loads its sound files over HTTP, so start a local web server in this folder:
 
